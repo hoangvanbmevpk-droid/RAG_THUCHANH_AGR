@@ -12,5 +12,9 @@ Neo4j-*-Created-*.txt
 __pycache__/
 *.zip
 kiemtra/
+**/scratch*/
 **/data/processed/
 **/outputs/audit_log.jsonl
+**/outputs/audit_log.encrypted
+**/outputs/*.tmp
+**/outputs/*.csv
