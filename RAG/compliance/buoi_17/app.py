@@ -1,4 +1,4 @@
-﻿import streamlit as st
+import streamlit as st
 import os
 os.environ["HF_HUB_DISABLE_PROGRESS_BARS"] = "1"
 os.environ["TQDM_DISABLE"] = "1"
@@ -10,9 +10,10 @@ import json
 sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from scripts.internal_lookup import InternalLookupApp
 
-# Initialize paths
 base_dir = os.path.dirname(os.path.abspath(__file__))
-data_path = os.path.join(base_dir, '..', 'buoi_16', 'data', 'processed', 'chunks_secure.csv')
+data_path = os.path.join(base_dir, 'data', 'chunks_combined_secure.csv')
+if not os.path.exists(data_path):
+    data_path = os.path.join(base_dir, '..', 'buoi_16', 'data', 'processed', 'chunks_secure.csv')
 log_path = os.path.join(base_dir, 'outputs', 'audit_log.jsonl')
 gap_report_path = os.path.join(base_dir, 'outputs', 'compliance_gap_report.md')
 gap_results_path = os.path.join(base_dir, 'outputs', 'compliance_gap_results.csv')

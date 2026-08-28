@@ -1,4 +1,4 @@
-﻿import streamlit as st
+import streamlit as st
 import os
 os.environ["HF_HUB_DISABLE_PROGRESS_BARS"] = "1"
 os.environ["TQDM_DISABLE"] = "1"
@@ -11,9 +11,10 @@ sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from scripts.compliance_checker import ComplianceChecker
 from scripts.audit_checklist_gen import AuditChecklistGenerator
 
-# Initialize paths
 base_dir = os.path.dirname(os.path.abspath(__file__))
 data_path = os.path.join(base_dir, 'data', 'chunks_combined_secure.csv')
+if not os.path.exists(data_path):
+    data_path = os.path.join(base_dir, '..', 'buoi_17', 'data', 'chunks_combined_secure.csv')
 log_path = os.path.join(base_dir, 'outputs', 'audit_log.jsonl')
 
 st.set_page_config(page_title="AI Kiá»ƒm ToÃ¡n & TuÃ¢n Thá»§ - BUá»”I 18", layout="wide")
@@ -130,9 +131,9 @@ with tab2:
     
     col1, col2 = st.columns([1, 1])
     with col1:
-        domain_uc4 = st.selectbox("Miá»n kiá»ƒm toÃ¡n (Domain)", ["An toÃ n kho quá»¹ & Váº­n chuyá»ƒn tiá»n", "Báº£o máº­t CNTT & AI", "PhÃ¢n quyá»n tÃ­n dá»¥ng", "Quáº£n lÃ½ CAR"])
+        domain_uc4 = st.selectbox("Miền kiểm toán (Domain)", ["An toàn kho quỹ & Bảo mật", "Quản lý rủi ro", "Tín dụng", "Bảo hiểm", "Công nghệ thông tin & AI"])
     with col2:
-        unit_uc4 = st.selectbox("ÄÆ¡n vá»‹ kiá»ƒm toÃ¡n (Unit)", ["Chi nhÃ¡nh loáº¡i 1", "PhÃ²ng giao dá»‹ch", "Khá»‘i CNTT", "PhÃ²ng Káº¿ toÃ¡n"])
+        unit_uc4 = st.selectbox("Ä Æ¡n vá»‹ kiá»ƒm toÃ¡n (Unit)", ["Chi nhÃ¡nh loáº¡i 1", "PhÃ²ng giao dá»‹ch", "Khá»‘i CNTT", "PhÃ²ng Káº¿ toÃ¡n"])
         
     btn_gen = st.button("ðŸ“‹ Táº¡o báº£n nhÃ¡p Checklist kiá»ƒm toÃ¡n")
     
