@@ -56,10 +56,10 @@ with st.sidebar:
         else:
             st.error("ðŸ”´ Dataset: Missing")
             
-    if st.button("ðŸ—‘ï¸ Reset Session / Clean Audit Log"):
+    if st.button("ðŸ—‘ï¸  Reset Session / Clean Audit Log"):
         if os.path.exists(log_path):
             os.remove(log_path)
-            st.success("ÄÃ£ xÃ³a Audit Log!")
+            st.success("Ä Ã£ xÃ³a Audit Log!")
             st.rerun()
 
 # --- TABS ---
@@ -71,22 +71,36 @@ with tab1:
     
     col1, col2 = st.columns([1, 1])
     with col1:
-        domain_filter = st.selectbox("Chá»n bá»™ lá»c Domain", ["Táº¥t cáº£", "Kho quá»¹", "CAR", "TÃ­n dá»¥ng"])
+        domain_filter = st.selectbox("Chọn bộ lọc Domain", [
+            "Tất cả", 
+            "An toàn kho quỹ & Bảo mật", 
+            "Quản lý rủi ro", 
+            "Tín dụng", 
+            "Bảo hiểm", 
+            "Công nghệ thông tin & AI",
+            "Xử lý nợ",
+            "Thanh toán ngân hàng",
+            "Quản lý mạng lưới",
+            "Tài chính kế toán",
+            "Nhân sự"
+        ])
     with col2:
         st.write("")
         st.write("")
-        btn_scan = st.button("ðŸš€ PhÃ¡t hiá»‡n xung Ä‘á»™t & MÃ¢u thuáº«n", use_container_width=True)
+        btn_scan = st.button("🚀 Phát hiện xung đột & Mâu thuẫn", use_container_width=True)
 
     if btn_scan:
         if checker:
-            with st.spinner("AI Ä‘ang quÃ©t vÃ  Ä‘á»‘i chiáº¿u cÃ¡c cáº·p quy Ä‘á»‹nh..."):
+            with st.spinner("AI đang quét và đối chiếu các cặp quy định..."):
                 pairs = [
-                    {"domain": "Kho quá»¹", "qa": "Quy Ä‘á»‹nh an toÃ n kho quá»¹ NHNN", "qb": "Quy trÃ¬nh kho quá»¹ ná»™i bá»™ Agribank"},
-                    {"domain": "CAR", "qa": "Tá»· lá»‡ an toÃ n vá»‘n tá»‘i thiá»ƒu", "qb": "ChÃ­nh sÃ¡ch CAR ná»™i bá»™"},
-                    {"domain": "TÃ­n dá»¥ng", "qa": "Giá»›i háº¡n cáº¥p tÃ­n dá»¥ng", "qb": "Háº¡n má»©c tÃ­n dá»¥ng ná»™i bá»™"}
+                    {"domain": "An toàn kho quỹ & Bảo mật", "qa": "Nghiêm cấm mang chìa khóa kho tiền ra khỏi trụ sở làm việc. Quản lý sử dụng chìa khóa kho tiền", "qb": "Quy định quản lý chìa khóa kho tiền và an toàn kho quỹ"},
+                    {"domain": "Quản lý rủi ro", "qa": "Tỷ lệ an toàn vốn tối thiểu (CAR) 8% Thông tư 41/2016/TT-NHNN", "qb": "Duy trì tỷ lệ an toàn vốn (CAR) tối thiểu 8.5%"},
+                    {"domain": "Tín dụng", "qa": "Giới hạn cấp tín dụng đối với một khách hàng và người có liên quan", "qb": "Hạn mức cấp tín dụng nội bộ"},
+                    {"domain": "Bảo hiểm", "qa": "Quy định hoạt động đại lý bảo hiểm của tổ chức tín dụng", "qb": "Quy trình phân phối bảo hiểm liên kết ngân hàng"},
+                    {"domain": "Công nghệ thông tin & AI", "qa": "An toàn hệ thống thông tin và quản trị rủi ro ứng dụng AI", "qb": "Quy định an toàn thông tin và ứng dụng công nghệ"}
                 ]
                 
-                if domain_filter != "Táº¥t cáº£":
+                if domain_filter != "Tất cả":
                     pairs = [p for p in pairs if p['domain'] == domain_filter]
                 
                 results = []
@@ -96,7 +110,7 @@ with tab1:
                     
                 df_res = pd.DataFrame(results).astype(str)
                 
-                st.markdown("### Káº¿t quáº£ PhÃ¢n tÃ­ch Xung Ä‘á»™t")
+                st.markdown("### Kết quả Phân tích Xung đột & Tuân thủ")
                 
                 for res in results:
                     # Determine severity color
@@ -105,49 +119,57 @@ with tab1:
                     elif res['severity'] == 'MEDIUM': sev_color = "orange"
                     elif res['severity'] == 'LOW': sev_color = "green"
                     
-                    st.markdown(f"**Domain:** {res['domain']} | **Loáº¡i mÃ¢u thuáº«n:** {res['conflict_type']} | **Severity:** <span style='color:{sev_color}; font-weight:bold;'>{res['severity']}</span>", unsafe_allow_html=True)
+                    st.markdown(f"**Domain:** {res['domain']} | **Loại mâu thuẫn:** {res['conflict_type']} | **Severity:** <span style='color:{sev_color}; font-weight:bold;'>{res['severity']}</span>", unsafe_allow_html=True)
                     
                     # 2-column layout for documents
                     c1, c2 = st.columns(2)
                     with c1:
-                        st.info(f"**VÄƒn báº£n A:** {res['doc_a_citation'] if res['doc_a_citation'] else 'N/A'}")
-                        st.write(res['doc_a_text'] if res['doc_a_text'] else "KhÃ´ng cÃ³ trÃ­ch Ä‘oáº¡n.")
+                        st.info(f"**Văn bản A:** {res['doc_a_citation'] if res['doc_a_citation'] else 'N/A'}")
+                        st.write(res['doc_a_text'] if res['doc_a_text'] else "Không có trích đoạn.")
                     with c2:
-                        st.warning(f"**VÄƒn báº£n B:** {res['doc_b_citation'] if res['doc_b_citation'] else 'N/A'}")
-                        st.write(res['doc_b_text'] if res['doc_b_text'] else "KhÃ´ng cÃ³ trÃ­ch Ä‘oáº¡n.")
+                        st.warning(f"**Văn bản B:** {res['doc_b_citation'] if res['doc_b_citation'] else 'N/A'}")
+                        st.write(res['doc_b_text'] if res['doc_b_text'] else "Không có trích đoạn.")
                         
-                    st.markdown(f"**PhÃ¢n tÃ­ch tá»« AI:** {res['description']}")
+                    st.markdown(f"**Phân tích từ AI:** {res['description']}")
                     
-                    st.checkbox(f"âœ”ï¸ Duyá»‡t káº¿t quáº£ (Status: {res['review_status']})", key=res['conflict_id'])
+                    st.checkbox(f"✔️ Duyệt kết quả (Status: {res['review_status']})", key=res['conflict_id'])
                     st.markdown("---")
                     
                 # Download button
                 csv = df_res.to_csv(index=False).encode('utf-8')
-                st.download_button("â¬‡ï¸ Táº£i vá» káº¿t quáº£ (CSV)", csv, "compliance_conflicts.csv", "text/csv")
+                st.download_button("⬇️ Tải về kết quả (CSV)", csv, "compliance_conflicts.csv", "text/csv")
 
 # --- TAB 2: UC4 ---
 with tab2:
-    st.subheader("Táº¡o Checklist Kiá»ƒm ToÃ¡n (Audit Checklist Generator)")
-    
-    col1, col2 = st.columns([1, 1])
-    with col1:
-        domain_uc4 = st.selectbox("Miền kiểm toán (Domain)", ["An toàn kho quỹ & Bảo mật", "Quản lý rủi ro", "Tín dụng", "Bảo hiểm", "Công nghệ thông tin & AI"])
-    with col2:
-        unit_uc4 = st.selectbox("Ä Æ¡n vá»‹ kiá»ƒm toÃ¡n (Unit)", ["Chi nhÃ¡nh loáº¡i 1", "PhÃ²ng giao dá»‹ch", "Khá»‘i CNTT", "PhÃ²ng Káº¿ toÃ¡n"])
+    st.subheader("Tạo Checklist Kiểm Toán (Audit Checklist Generator)")
+    col1_uc4, col2_uc4 = st.columns([1, 1])
+    with col1_uc4:
+        domain_uc4 = st.selectbox("Miền kiểm toán (Domain)", [
+            "Tất cả (Kho quỹ + CNTT)",
+            "An toàn kho quỹ & Vận chuyển tiền", 
+            "Bảo mật CNTT & AI"
+        ])
+    with col2_uc4:
+        unit_uc4 = st.selectbox("Đơn vị kiểm toán (Unit)", ["Chi nhánh loại 1", "Khối CNTT", "Phòng giao dịch", "Phòng Kế toán"])
         
-    btn_gen = st.button("ðŸ“‹ Táº¡o báº£n nhÃ¡p Checklist kiá»ƒm toÃ¡n")
+    btn_gen = st.button("📋 Tạo bản nháp Checklist kiểm toán")
     
     if btn_gen:
         if generator:
-            with st.spinner(f"Äang sinh checklist kiá»ƒm toÃ¡n cho '{domain_uc4}' táº¡i '{unit_uc4}'..."):
-                items = generator.generate(domain_uc4, unit_uc4, role=role_str)
+            with st.spinner(f"Đang sinh checklist kiểm toán cho '{domain_uc4}' tại '{unit_uc4}'..."):
+                if "Tất cả" in domain_uc4:
+                    items_at = generator.generate("An toàn kho quỹ & Vận chuyển tiền", "Chi nhánh loại 1", role=role_str)
+                    items_cntt = generator.generate("Bảo mật CNTT & AI", "Khối CNTT", role=role_str)
+                    items = (items_at + items_cntt)[:7]
+                else:
+                    items = generator.generate(domain_uc4, unit_uc4, role=role_str)
                 
                 if not items:
-                    st.warning("KhÃ´ng táº¡o Ä‘Æ°á»£c má»¥c kiá»ƒm tra nÃ o (CÃ³ thá»ƒ do thiáº¿u quy Ä‘á»‹nh hoáº·c khÃ´ng cÃ³ quyá»n).")
+                    st.warning("KhÃ´ng táº¡o Ä‘Æ°á»£c má»¥c kiá»ƒm tra nÃ o (CÃ³ thá»ƒ do thiáº¿u quy Ä‘á»‹nh hoáº·c khÃ´ng cÃ³ quyá» n).")
                 else:
                     df_items = pd.DataFrame(items).astype(str)
                     
-                    st.markdown("### Danh má»¥c Checklist Äá» xuáº¥t")
+                    st.markdown("### Danh má»¥c Checklist Ä á»  xuáº¥t")
                     
                     # Highlight colors in table based on risk
                     def highlight_risk(val):
