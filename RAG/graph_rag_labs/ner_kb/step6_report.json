@@ -1,0 +1,97 @@
+{
+  "total": 217,
+  "pass": 217,
+  "fail": 0,
+  "counts": {
+    "THAM_CHIEU": 66,
+    "SUA_DOI_BO_SUNG": 57,
+    "BAN_HANH_BOI": 30,
+    "KY_BOI": 30,
+    "THUOC_LINH_VUC": 22,
+    "THAY_THE_BOI": 8,
+    "AP_DUNG_CHO": 4
+  },
+  "fail_reasons": {},
+  "samples": [
+    {
+      "source": "56/2024/TT-NHNN",
+      "target": "Thanh tra, giám sát ngân hàng",
+      "relationship_type": "THUOC_LINH_VUC",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Trích xuất từ metadata: Thanh tra, giám sát ngân hàng"
+    },
+    {
+      "source": "52/VBHN-NHNN",
+      "target": "11/2026/TT-NHNN",
+      "relationship_type": "SUA_DOI_BO_SUNG",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Thông tư số 11/2026/TT-NHNN ngày 19 tháng 5 năm 2026 của Thống đốc Ngân hàng Nhà nước Việt Nam phân cấp thực hiện thủ tục hành chính trong lĩnh vực thông tin tín dụng và sửa đổi, bổ sung một số điều của các Thông tư liên quan đến cắt giảm, đơn giản hóa, phân cấp thực hiện thủ tục hành chính trong lĩnh vực thành lập và hoạt động ngân hàng, có hiệu lực kể từ ngày 19 tháng 5 năm 2026."
+    },
+    {
+      "source": "105/2016/TT-BTC",
+      "target": "28/2005/PL-UBTVQH",
+      "relationship_type": "THAM_CHIEU",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Căn cứ Pháp lệnh Ngoại hối số 28/2005/PL-UBTVQH ngày 13 tháng 12 năm 2005;"
+    },
+    {
+      "source": "29/2024/TT-NHNN",
+      "target": "21/2019/TT-NHNN",
+      "relationship_type": "SUA_DOI_BO_SUNG",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "c) Điều 2, khoản 1 Điều 6 Thông tư 21/2019/TT-NHNN ngày 14/11/2019 của Thống đốc Ngân hàng Nhà nước sửa đổi, bổ sung một số điều của các Thông tư quy định về ngân hàng hợp tác xã, quỹ tín dụng nhân dân và quỹ bảo đảm an toàn hệ thống quỹ tín dụng nhân dân;"
+    },
+    {
+      "source": "08/2021/TT-BTC",
+      "target": "Kế toán, kiểm toán",
+      "relationship_type": "THUOC_LINH_VUC",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Trích xuất từ metadata: Kế toán, kiểm toán"
+    },
+    {
+      "source": "08/2021/TT-BTC",
+      "target": "05/2019/NĐ-CP",
+      "relationship_type": "THAM_CHIEU",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Căn cứ Nghị định 05/2019/NĐ-CP ngày 22 tháng 01 năm 2019 của Chính phủ về kiểm toán nội bộ;"
+    },
+    {
+      "source": "31/2012/TT-NHNN",
+      "target": "27/2024/TT-NHNN",
+      "relationship_type": "THAY_THE_BOI",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Thông tư này bãi bỏ: a) Thông tư số 31/2012/TT-NHNN ngày 26 tháng 11 năm 2012 của Thống đốc Ngân hàng Nhà nước quy định về ngân hàng hợp tác xã;"
+    },
+    {
+      "source": "01/2014/TT-NHNN",
+      "target": "60/2006/QĐ-NHNN",
+      "relationship_type": "SUA_DOI_BO_SUNG",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "b) Quyết định số 27/2007/QĐ-NHNN ngày 21/6/2007 sửa đổi, bổ sung một số Điều của Chế độ giao nhận, bảo quản, vận chuyển tiền mặt, tài sản quý, giấy tờ có giá ban hành theo Quyết định số 60/2006/QĐ-NHNN;"
+    },
+    {
+      "source": "73/2016/NĐ-CP",
+      "target": "Doanh nghiệp bảo hiểm, chi nhánh nước ngoài, doanh nghiệp môi giới bảo hiểm, đại lý bảo hiểm, các tổ chức, cá nhân khác có liên quan",
+      "relationship_type": "AP_DUNG_CHO",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Trích xuất từ metadata: Doanh nghiệp bảo hiểm, chi nhánh nước ngoài, doanh nghiệp môi giới bảo hiểm, đại lý bảo hiểm, các tổ chức, cá nhân khác có liên quan"
+    },
+    {
+      "source": "202/2012/TT-BTC",
+      "target": "07/ĐKHN",
+      "relationship_type": "THAM_CHIEU",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Mẫu Giấy chứng nhận đăng ký hành nghề kiểm toán được quy định tại Phụ lục số 07/ĐKHN ban hành kèm theo Thông tư này."
+    }
+  ]
+}

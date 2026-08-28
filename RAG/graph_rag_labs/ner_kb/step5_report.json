@@ -1,0 +1,93 @@
+{
+  "counts": {
+    "THAM_CHIEU": 66,
+    "SUA_DOI_BO_SUNG": 57,
+    "BAN_HANH_BOI": 30,
+    "KY_BOI": 30,
+    "THUOC_LINH_VUC": 22,
+    "THAY_THE_BOI": 8,
+    "AP_DUNG_CHO": 4
+  },
+  "samples": [
+    {
+      "source": "105/2016/TT-BTC",
+      "target": "Bộ Tài chính",
+      "relationship_type": "BAN_HANH_BOI",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Trích xuất từ metadata: Bộ Tài chính"
+    },
+    {
+      "source": "202/2012/TT-BTC",
+      "target": "01/ĐKHN",
+      "relationship_type": "THAM_CHIEU",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Đơn đề nghị cấp Giấy chứng nhận đăng ký hành nghề kiểm toán theo mẫu quy định tại Phụ lục số 01/ĐKHN ban hành kèm theo Thông tư này."
+    },
+    {
+      "source": "44/2011/TT-NHNN",
+      "target": "Ngân hàng Nhà nước Việt Nam",
+      "relationship_type": "BAN_HANH_BOI",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Trích xuất từ metadata: Ngân hàng Nhà nước Việt Nam"
+    },
+    {
+      "source": "135/2015/NĐ-CP",
+      "target": "Chính phủ",
+      "relationship_type": "BAN_HANH_BOI",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Trích xuất từ metadata: Chính phủ"
+    },
+    {
+      "source": "67/2011/QH12",
+      "target": "Quốc hội",
+      "relationship_type": "BAN_HANH_BOI",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Trích xuất từ metadata: Quốc hội"
+    },
+    {
+      "source": "202/2012/TT-BTC",
+      "target": "07/ĐKHN",
+      "relationship_type": "THAM_CHIEU",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Mẫu Giấy chứng nhận đăng ký hành nghề kiểm toán được quy định tại Phụ lục số 07/ĐKHN ban hành kèm theo Thông tư này."
+    },
+    {
+      "source": "37/2014/TT-NHNN",
+      "target": "Tổ chức, cá nhân khác có liên quan đến công việc thiết kế mẫu tiền, chế tạo bản in, khuôn đúc và in, đúc tiền",
+      "relationship_type": "AP_DUNG_CHO",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Trích xuất từ metadata: Tổ chức, cá nhân khác có liên quan đến công việc thiết kế mẫu tiền, chế tạo bản in, khuôn đúc và in, đúc tiền"
+    },
+    {
+      "source": "73/2016/NĐ-CP",
+      "target": "45/2007/NĐ-CP",
+      "relationship_type": "SUA_DOI_BO_SUNG",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Nghị định số 123/2011/NĐ-CP ngày 28 tháng 12 năm 2011 của Chính phủ quy định chi tiết thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm và sửa đổi, bổ sung một số điều của Nghị định số 45/2007/NĐ-CP ngày 27 tháng 3 năm 2007 của Chính phủ quy định chi tiết thi hành một số điều của Luật kinh doanh bảo hiểm;"
+    },
+    {
+      "source": "69/2025/TT-NHNN",
+      "target": "26/2025/NĐ-CP",
+      "relationship_type": "THAM_CHIEU",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Căn cứ Nghị định số 26/2025/NĐ-CP của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ngân hàng Nhà nước Việt Nam;"
+    },
+    {
+      "source": "44/2011/TT-NHNN",
+      "target": "62/2025/TT-NHNN",
+      "relationship_type": "THAY_THE_BOI",
+      "method": "Rule_based",
+      "confidence": "High",
+      "evidence": "Thông tư này bãi bỏ Thông tư số 44/2011/TT-NHNN ngày 29 tháng 12 năm 2011 của Thống đốc Ngân hàng Nhà nước Việt Nam quy định về hệ thống kiểm soát nội bộ và kiểm toán nội bộ của tổ chức tín dụng, chi nhánh ngân hàng nước ngoài."
+    }
+  ]
+}

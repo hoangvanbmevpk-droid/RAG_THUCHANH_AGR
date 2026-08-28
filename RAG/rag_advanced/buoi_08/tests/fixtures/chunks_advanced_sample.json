@@ -1,0 +1,66 @@
+[
+  {
+    "chunk_id": "c1",
+    "strategy": "hierarchical",
+    "source": "Luat_NganHang.pdf",
+    "page_start": 1,
+    "page_end": 1,
+    "text": "Điều 1: Quy định về phân loại nợ xấu nhóm 1 và nhóm 2."
+  },
+  {
+    "chunk_id": "c2",
+    "strategy": "hierarchical",
+    "source": "Luat_NganHang.pdf",
+    "page_start": 2,
+    "page_end": 2,
+    "text": "Khoản 2: Tổ chức tín dụng phải trích lập dự phòng rủi ro tín dụng theo quy định hiện hành."
+  },
+  {
+    "chunk_id": "c3",
+    "strategy": "hierarchical",
+    "source": "TT_02.pdf",
+    "page_start": 3,
+    "page_end": 4,
+    "text": "Điều 4: Cơ cấu lại thời hạn trả nợ. Ngân hàng được phép xem xét điều chỉnh kỳ hạn gốc và lãi."
+  },
+  {
+    "chunk_id": "c4",
+    "strategy": "hierarchical",
+    "source": "TT_02.pdf",
+    "page_start": 5,
+    "page_end": 5,
+    "text": "Ngân hàng Nhà nước có quyền ban hành quyết định về gia hạn thời gian thanh toán khoản vay."
+  },
+  {
+    "chunk_id": "c5",
+    "strategy": "hierarchical",
+    "source": "QC_01.pdf",
+    "page_start": 1,
+    "page_end": 1,
+    "text": "Cách làm bánh chưng ngày Tết: Chuẩn bị gạo nếp, đỗ xanh, thịt lợn và lá dong."
+  },
+  {
+    "chunk_id": "c6",
+    "strategy": "hierarchical",
+    "source": "QC_02.pdf",
+    "page_start": 1,
+    "page_end": 1,
+    "text": "Nguyên tắc bảo đảm an toàn hệ thống thông tin ngân hàng."
+  },
+  {
+    "chunk_id": "c7",
+    "strategy": "hierarchical",
+    "source": "Luat_NganHang.pdf",
+    "page_start": 7,
+    "page_end": 7,
+    "text": "Quy định về việc thành lập và hoạt động của ngân hàng thương mại cổ phần."
+  },
+  {
+    "chunk_id": "c8",
+    "strategy": "hierarchical",
+    "source": "TT_06.pdf",
+    "page_start": 2,
+    "page_end": 2,
+    "text": "Các giới hạn cấp tín dụng và bảo lãnh ngân hàng cho khách hàng doanh nghiệp."
+  }
+]

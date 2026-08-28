@@ -1,0 +1,45 @@
+{
+  "report": [
+    "Metadata: 30 dòng, 17 cột",
+    "Content: 30 dòng, 2 cột",
+    "Duplicate IDs: Metadata (0), Content (0)",
+    "ID Mismatches: 0 (Chỉ ở meta: 0, Chỉ ở content: 0)",
+    "Số document sau khi merge: 30",
+    "Thống kê missing values trên metadata:",
+    " - title: NULL: 0, Rỗng: 0, 'Chưa phân loại': 0",
+    " - so_ky_hieu: NULL: 0, Rỗng: 0, 'Chưa phân loại': 0",
+    " - ngay_ban_hanh: NULL: 0, Rỗng: 0, 'Chưa phân loại': 0",
+    " - loai_van_ban: NULL: 0, Rỗng: 0, 'Chưa phân loại': 0",
+    " - ngay_co_hieu_luc: NULL: 2, Rỗng: 0, 'Chưa phân loại': 0",
+    " - ngay_het_hieu_luc: NULL: 28, Rỗng: 0, 'Chưa phân loại': 0",
+    " - nguon_thu_thap: NULL: 10, Rỗng: 0, 'Chưa phân loại': 0",
+    " - ngay_dang_cong_bao: NULL: 22, Rỗng: 0, 'Chưa phân loại': 0",
+    " - nganh: NULL: 5, Rỗng: 0, 'Chưa phân loại': 1",
+    " - linh_vuc: NULL: 3, Rỗng: 0, 'Chưa phân loại': 8",
+    " - co_quan_ban_hanh: NULL: 0, Rỗng: 0, 'Chưa phân loại': 0",
+    " - chuc_danh: NULL: 1, Rỗng: 0, 'Chưa phân loại': 0",
+    " - nguoi_ky: NULL: 1, Rỗng: 0, 'Chưa phân loại': 0",
+    " - pham_vi: NULL: 0, Rỗng: 0, 'Chưa phân loại': 0",
+    " - thong_tin_ap_dung: NULL: 30, Rỗng: 0, 'Chưa phân loại': 0",
+    " - tinh_trang_hieu_luc: NULL: 0, Rỗng: 0, 'Chưa phân loại': 0",
+    "Số lượng document có content_clean bị rỗng: 0"
+  ],
+  "samples": [
+    {
+      "id": "166170",
+      "content_html_snippet": "<html>\n <head></head>\n <body>\n  <table border=\"1\" style=\"border-collapse: collapse; width: 115.187%; height: 118.2px; border-width: 1px; border-color:...",
+      "content_clean_snippet": "QUỐC HỘI CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc Luật số: 32/2024/QH15 LUẬT CÁC TỔ CHỨC TÍN DỤNG Căn cứ Hiến pháp nước Cộng hòa..."
+    },
+    {
+      "id": "112025",
+      "content_html_snippet": "<html>\n <head></head>\n <body>\n  <div>\n   <div style=\"width: 100%; font-family: 'Times New Roman', serif; font-size: 14px; color: #000;\">\n    <div styl...",
+      "content_clean_snippet": "CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc Số: 73/2016/NĐ-CP Hà Nội, ngày 01 tháng 7 năm 2016 NGHỊ ĐỊNH QUY ĐỊNH CHI TIẾ..."
+    }
+  ],
+  "pass_conditions": {
+    "cleaned_exists": true,
+    "doc_count": 30,
+    "no_lost_ids": true,
+    "clean_not_empty": true
+  }
+}

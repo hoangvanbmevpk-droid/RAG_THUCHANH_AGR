@@ -1,0 +1,73 @@
+{
+  "node_counts": {
+    "Document": 30,
+    "CoQuan": 5,
+    "NguoiKy": 14,
+    "DoiTuongApDung": 7,
+    "LinhVuc": 13
+  },
+  "rel_counts": {
+    "BAN_HANH_BOI": 30,
+    "KY_BOI": 30,
+    "THUOC_LINH_VUC": 22,
+    "SUA_DOI_BO_SUNG": 8,
+    "THAM_CHIEU": 7,
+    "AP_DUNG_CHO": 4,
+    "THAY_THE_BOI": 2
+  },
+  "doc_nguoiky": [
+    {
+      "doc": "44/2011/TT-NHNN",
+      "person": "Trần Minh Tuấn"
+    },
+    {
+      "doc": "46/2023/NĐ-CP",
+      "person": "Lê Minh Khái"
+    },
+    {
+      "doc": "41/2016/TT-NHNN",
+      "person": "Nguyễn Đồng Tiến"
+    }
+  ],
+  "doc_doituong": [
+    {
+      "doc": "66/2020/TT-BTC",
+      "obj": "Các doanh nghiệp không thuộc quy định tại khoản 1 Điều này"
+    },
+    {
+      "doc": "05/2019/NĐ-CP",
+      "obj": "Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ; Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương; Các đơn vị sự nghiệp công lập; Các doanh nghiệp; Các tổ chức, cá nhân khác có liên quan đến hoạt động kiểm toán nội bộ"
+    },
+    {
+      "doc": "37/2014/TT-NHNN",
+      "obj": "Tổ chức, cá nhân khác có liên quan đến công việc thiết kế mẫu tiền, chế tạo bản in, khuôn đúc và in, đúc tiền"
+    }
+  ],
+  "doc_doc": [
+    {
+      "source": "63/2025/TT-NHNN",
+      "rel": "SUA_DOI_BO_SUNG",
+      "target": "01/2025/TT-NHNN"
+    },
+    {
+      "source": "69/2025/TT-NHNN",
+      "rel": "SUA_DOI_BO_SUNG",
+      "target": "62/2024/TT-NHNN"
+    },
+    {
+      "source": "63/2025/TT-NHNN",
+      "rel": "SUA_DOI_BO_SUNG",
+      "target": "29/2024/TT-NHNN"
+    },
+    {
+      "source": "41/2016/TT-NHNN",
+      "rel": "THAY_THE_BOI",
+      "target": "22/2023/TT-NHNN"
+    },
+    {
+      "source": "44/2011/TT-NHNN",
+      "rel": "THAY_THE_BOI",
+      "target": "62/2025/TT-NHNN"
+    }
+  ]
+}

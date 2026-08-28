@@ -1,0 +1,71 @@
+[
+  {
+    "query_id": "Q01",
+    "question": "Trích lập dự phòng rủi ro tín dụng được thực hiện như thế nào?",
+    "relevant_chunk_ids": [
+      "c2"
+    ],
+    "scope": "in_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q02",
+    "question": "Quy định về cơ cấu lại thời hạn trả nợ gốc và lãi?",
+    "relevant_chunk_ids": [
+      "c3",
+      "c4"
+    ],
+    "scope": "in_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q03",
+    "question": "Nợ xấu nhóm 1 được phân loại ra sao?",
+    "relevant_chunk_ids": [
+      "c1"
+    ],
+    "scope": "in_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q04",
+    "question": "Hướng dẫn gói bánh chưng?",
+    "relevant_chunk_ids": [],
+    "scope": "out_of_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q05",
+    "question": "Quy định an toàn thông tin ngân hàng?",
+    "relevant_chunk_ids": [
+      "c6"
+    ],
+    "scope": "in_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q06",
+    "question": "Thủ tục thành lập ngân hàng cổ phần?",
+    "relevant_chunk_ids": [
+      "c7"
+    ],
+    "scope": "in_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q07",
+    "question": "Ngân hàng nào có lãi suất tiết kiệm cao nhất hiện nay?",
+    "relevant_chunk_ids": [],
+    "scope": "out_of_scope",
+    "needs_human_review": true
+  },
+  {
+    "query_id": "Q08",
+    "question": "Giới hạn cấp tín dụng cho doanh nghiệp được quy định thế nào?",
+    "relevant_chunk_ids": [
+      "c8"
+    ],
+    "scope": "in_scope",
+    "needs_human_review": true
+  }
+]

@@ -1,0 +1,4 @@
+// Tạo Constraints (Yêu cầu Neo4j >= 4.0)
+CREATE CONSTRAINT ruiro_id IF NOT EXISTS FOR (r:RuiRo) REQUIRE r.id IS UNIQUE;
+CREATE CONSTRAINT kiemsoat_id IF NOT EXISTS FOR (k:KiemSoat) REQUIRE k.id IS UNIQUE;
+CREATE CONSTRAINT sukienruiro_id IF NOT EXISTS FOR (s:SuKienRuiRo) REQUIRE s.id IS UNIQUE;

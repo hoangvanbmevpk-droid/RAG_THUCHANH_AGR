@@ -1,0 +1,16 @@
+.env
+.env.*
+*.key
+*secret*
+*credential*
+Neo4j-*-Created-*.txt
+**/index/
+**/cache/
+*.pkl
+**/storage/
+.venv*/
+__pycache__/
+*.zip
+kiemtra/
+**/data/processed/
+**/outputs/audit_log.jsonl

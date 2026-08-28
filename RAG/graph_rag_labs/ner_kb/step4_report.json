@@ -1,0 +1,59 @@
+{
+  "count_before": 69,
+  "count_after": 69,
+  "merged_aliases": [
+    "NGÂN HÀNG NHÀ NƯỚC VIỆT NAM -> Ngân Hàng Nhà Nước Việt Nam"
+  ],
+  "samples": [
+    {
+      "original_name": "Ngân hàng Nhà nước Việt Nam",
+      "entity_type": "CoQuan",
+      "canonical_name": "Ngân hàng Nhà nước Việt Nam"
+    },
+    {
+      "original_name": "Tạ Anh Tuấn",
+      "entity_type": "NguoiKy",
+      "canonical_name": "Tạ Anh Tuấn"
+    },
+    {
+      "original_name": "37/2014/TT-NHNN",
+      "entity_type": "VanBan",
+      "canonical_name": "37/2014/TT-NHNN"
+    },
+    {
+      "original_name": "57/2024/TT-NHNN",
+      "entity_type": "VanBan",
+      "canonical_name": "57/2024/TT-NHNN"
+    },
+    {
+      "original_name": "22/2023/TT-NHNN",
+      "entity_type": "VanBan",
+      "canonical_name": "22/2023/TT-NHNN"
+    },
+    {
+      "original_name": "Ngân hàng",
+      "entity_type": "LinhVuc",
+      "canonical_name": "Ngân hàng"
+    },
+    {
+      "original_name": "Quốc hội",
+      "entity_type": "CoQuan",
+      "canonical_name": "Quốc hội"
+    },
+    {
+      "original_name": "Kinh doanh bảo hiểm",
+      "entity_type": "LinhVuc",
+      "canonical_name": "Kinh doanh bảo hiểm"
+    },
+    {
+      "original_name": "Đỗ Hoàng Anh Tuấn",
+      "entity_type": "NguoiKy",
+      "canonical_name": "Đỗ Hoàng Anh Tuấn"
+    },
+    {
+      "original_name": "41/2016/TT-NHNN",
+      "entity_type": "VanBan",
+      "canonical_name": "41/2016/TT-NHNN"
+    }
+  ]
+}

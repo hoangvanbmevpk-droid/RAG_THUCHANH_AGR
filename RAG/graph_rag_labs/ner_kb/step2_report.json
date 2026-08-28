@@ -1,0 +1,89 @@
+{
+  "report": [
+    "Tổng số candidate: 137",
+    "Số candidate theo trigger:",
+    " - Sửa đổi, bổ sung: 57",
+    " - Căn cứ: 41",
+    " - Nhắc đến: 30",
+    " - Bãi bỏ: 5",
+    " - Thay thế: 4"
+  ],
+  "samples": [
+    {
+      "source_id": "112025",
+      "source_so_ky_hieu": "73/2016/NĐ-CP",
+      "target_so_ky_hieu": "67/2014/NĐ-CP",
+      "trigger": "Nhắc đến",
+      "evidence": "Đại lý bán sản phẩm bảo hiểm liên kết đầu tư, bảo hiểm hưu trí, bảo hiểm theo Nghị định 67/2014/NĐ-CP 1."
+    },
+    {
+      "source_id": "112025",
+      "source_so_ky_hieu": "73/2016/NĐ-CP",
+      "target_so_ky_hieu": "45/2007/NĐ-CP",
+      "trigger": "Nhắc đến",
+      "evidence": "Nghị định số 45/2007/NĐ-CP ngày 27 tháng 3 năm 2007 của Chính phủ quy định chi tiết thi hành một số điều của Luật kinh doanh bảo hiểm;"
+    },
+    {
+      "source_id": "112025",
+      "source_so_ky_hieu": "73/2016/NĐ-CP",
+      "target_so_ky_hieu": "123/2011/NĐ-CP",
+      "trigger": "Sửa đổi, bổ sung",
+      "evidence": "Nghị định số 123/2011/NĐ-CP ngày 28 tháng 12 năm 2011 của Chính phủ quy định chi tiết thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm và sửa đổi, bổ sung một số điều của Nghị định số 45/2007/NĐ-CP ngày 27 tháng 3 năm 2007 của Chính phủ quy định chi tiết thi hành một số điều của Luật kinh doanh bảo hiểm;"
+    },
+    {
+      "source_id": "112025",
+      "source_so_ky_hieu": "73/2016/NĐ-CP",
+      "target_so_ky_hieu": "45/2007/NĐ-CP",
+      "trigger": "Sửa đổi, bổ sung",
+      "evidence": "Nghị định số 123/2011/NĐ-CP ngày 28 tháng 12 năm 2011 của Chính phủ quy định chi tiết thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật kinh doanh bảo hiểm và sửa đổi, bổ sung một số điều của Nghị định số 45/2007/NĐ-CP ngày 27 tháng 3 năm 2007 của Chính phủ quy định chi tiết thi hành một số điều của Luật kinh doanh bảo hiểm;"
+    },
+    {
+      "source_id": "112025",
+      "source_so_ky_hieu": "73/2016/NĐ-CP",
+      "target_so_ky_hieu": "68/2014/NĐ-CP",
+      "trigger": "Sửa đổi, bổ sung",
+      "evidence": "Nghị định số 68/2014/NĐ-CP ngày 09 tháng 7 năm 2014 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 45/2007/NĐ-CP ngày 27 tháng 3 năm 2007 của Chính phủ quy định chi tiết thi hành một số điều của Luật kinh doanh bảo hiểm và Nghị định số 46/2007/NĐ-CP ngày 27 tháng 3 năm 2007 của Chính phủ quy định chế độ tài chính đối với doanh nghiệp bảo hiểm, doanh nghiệp môi giới bảo hiểm hết hiệu lực thi hành kể từ ngày Nghị định này có hiệu lực."
+    },
+    {
+      "source_id": "112025",
+      "source_so_ky_hieu": "73/2016/NĐ-CP",
+      "target_so_ky_hieu": "46/2007/NĐ-CP",
+      "trigger": "Sửa đổi, bổ sung",
+      "evidence": "Nghị định số 68/2014/NĐ-CP ngày 09 tháng 7 năm 2014 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 45/2007/NĐ-CP ngày 27 tháng 3 năm 2007 của Chính phủ quy định chi tiết thi hành một số điều của Luật kinh doanh bảo hiểm và Nghị định số 46/2007/NĐ-CP ngày 27 tháng 3 năm 2007 của Chính phủ quy định chế độ tài chính đối với doanh nghiệp bảo hiểm, doanh nghiệp môi giới bảo hiểm hết hiệu lực thi hành kể từ ngày Nghị định này có hiệu lực."
+    },
+    {
+      "source_id": "38128",
+      "source_so_ky_hieu": "37/2014/TT-NHNN",
+      "target_so_ky_hieu": "156/2013/NĐ-CP",
+      "trigger": "Căn cứ",
+      "evidence": "Căn cứ Nghị định số 156/2013/NĐ-CP ngày 11/11/2013 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ngân hàng Nhà nước Việt Nam;"
+    },
+    {
+      "source_id": "38128",
+      "source_so_ky_hieu": "37/2014/TT-NHNN",
+      "target_so_ky_hieu": "40/2012/NĐ-CP",
+      "trigger": "Căn cứ",
+      "evidence": "Căn cứ Nghị định số 40/2012/NĐ-CP ngày 02/5/2012 của Chính phủ về nghiệp vụ phát hành tiền;"
+    },
+    {
+      "source_id": "38128",
+      "source_so_ky_hieu": "37/2014/TT-NHNN",
+      "target_so_ky_hieu": "23/2009/TT-NHNN",
+      "trigger": "Thay thế",
+      "evidence": "Điều khoản thi hành Thông tư này có hiệu lực thi hành từ ngày 12 tháng 01 năm 2015 và thay thế Thông tư số 23/2009/TT-NHNN ngày 02/12/2009 quy định việc thiết kế mẫu, chế bản và quản lý in, đúc tiền Việt Nam."
+    },
+    {
+      "source_id": "163441",
+      "source_so_ky_hieu": "46/2023/NĐ-CP",
+      "target_so_ky_hieu": "47/2020/NĐ-CP",
+      "trigger": "Nhắc đến",
+      "evidence": "Kết nối Cơ sở dữ liệu về hoạt động kinh doanh bảo hiểm Việc kết nối Cơ sở dữ liệu về kinh doanh bảo hiểm với các cơ sở dữ liệu quốc gia và các cơ sở dữ liệu chuyên ngành khác được thực hiện theo quy định tại Nghị định số 47/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ về quản lý, kết nối và chia sẻ dữ liệu số trong cơ quan nhà nước và pháp luật chuyên ngành."
+    }
+  ],
+  "pass_conditions": {
+    "exists": true,
+    "no_dup": true,
+    "evidence_not_empty": true,
+    "count": 137
+  }
+}

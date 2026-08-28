@@ -1,0 +1,19 @@
+question,ground_truth,difficulty,usecase
+Hệ thống công nghệ thông tin cần đảm bảo điều gì?,"Hệ thống công nghệ thông tin phải đảm bảo đáp ứng các yêu cầu về quản trị điều hành, quản lý rủi ro của chi nhánh ngân hàng nước ngoài và các quy định của Ngân hàng Nhà nước.",medium,IT
+Những yêu cầu nào mà hệ thống công nghệ thông tin phải đáp ứng?,"Hệ thống công nghệ thông tin phải đáp ứng các yêu cầu về quản trị điều hành, quản lý rủi ro của chi nhánh ngân hàng nước ngoài và các quy định của Ngân hàng Nhà nước.",easy,Compliance
+Báo cáo nào cần được pháp nhân chuẩn bị để tham gia góp vốn thành lập quỹ tín dụng nhân dân?,Báo cáo khả năng tài chính,easy,Finance
+Phụ lục số mấy quy định mẫu báo cáo khả năng tài chính để tham gia góp vốn thành lập quỹ tín dụng nhân dân?,Phụ lục số 05,medium,Compliance
+Vay Ngân hàng Nhà nước dưới hình thức nào?,Vay Ngân hàng Nhà nước dưới hình thức tái cấp vốn.,easy,Finance
+Hình thức tái cấp vốn là gì?,Hình thức tái cấp vốn là một cách Ngân hàng Nhà nước cung cấp vốn cho các ngân hàng thương mại.,medium,Finance
+What information is required for individuals who do not have Vietnamese nationality?,Their current place of residence is required.,medium,Immigration
+What details must be provided regarding a person's passport?,"The passport number, issuance date, and place of issuance must be provided.",easy,Travel
+Chúng tôi sẽ làm gì với các thủ tục liên quan?,Chúng tôi sẽ hoàn tất các thủ tục liên quan.,easy,Legal
+Chúng tôi cam kết chịu trách nhiệm về điều gì trong đơn và hồ sơ kèm theo?,Chúng tôi cam kết chịu trách nhiệm về sự chính xác và tuân thủ quy định pháp luật của đơn này và hồ sơ kèm theo.,medium,Compliance
+Điều 95 nói về nội dung gì?,Điều 95 nói về hạn mức chi trả của Quỹ bảo vệ người được bảo hiểm.,easy,Legal
+Quỹ nào được đề cập trong Điều 95?,Quỹ bảo vệ người được bảo hiểm.,medium,Finance
+"Sau bao nhiêu ngày làm việc kể từ ngày hoàn thành phương án xử lý, quỹ tín dụng nhân dân phải có văn bản báo cáo việc hoàn thành phương án xử lý?",Sau 05 ngày làm việc,easy,Finance
+"Quỹ tín dụng nhân dân gửi văn bản báo cáo và đề nghị sửa đổi, bổ sung Giấy phép đối với nội dung gì?",Địa bàn hoạt động,medium,Finance
+Cơ quan nào phải thông báo tình trạng hợp tác xã đang làm thủ tục giải thể?,Cơ quan đăng ký kinh doanh,easy,Legal
+Thông báo tình trạng hợp tác xã giải thể phải đăng tải những gì?,Quyết định thu hồi Giấy chứng nhận đăng ký hợp tác xã hoặc quyết định của Tòa án đã có hiệu lực pháp luật,medium,Legal
+Chính phủ quy định về điều gì liên quan đến hợp tác xã?,"Chính phủ quy định về giao dịch nội bộ và thu nhập từ giao dịch nội bộ của hợp tác xã, liên hiệp hợp tác xã.",medium,Legal
+Những đối tượng nào được đề cập trong quy định của Chính phủ về giao dịch nội bộ?,Hợp tác xã và liên hiệp hợp tác xã.,easy,Compliance

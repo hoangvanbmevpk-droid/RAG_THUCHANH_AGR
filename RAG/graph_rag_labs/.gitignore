@@ -1,0 +1,7 @@
+**/index/
+**/cache/
+*.pkl
+.env
+.venv/
+__pycache__/
+*.csv
